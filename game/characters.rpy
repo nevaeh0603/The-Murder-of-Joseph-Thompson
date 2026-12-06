@@ -1,4 +1,4 @@
-#I have 5 suspects, 1 who was murdered, 1 detective (user), 1 detective assistant who just listens and is with the det.
+#I have 5 suspects, 1 who was murdered, 1 detective (user)
 
 define a= Character("Arthur Shaw", colour="#c9a66b")
 
